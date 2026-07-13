@@ -1,0 +1,10 @@
+{
+  "name": "brawl-clone-festival",
+  "version": "1.0.0",
+  "description": "School Festival 1v1 Top-Down Shooter",
+  "main": "src/main.js",
+  "scripts": {
+    "deploy": "firebase deploy"
+  },
+  "dependencies": {}
+}
